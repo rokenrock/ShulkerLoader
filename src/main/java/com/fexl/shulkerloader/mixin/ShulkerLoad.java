@@ -74,7 +74,7 @@ public class ShulkerLoad {
 		
 		if(pickup_item.getCount() == 0) { 
 			//Kill the ItemEntity
-			itemEntity.kill();
+			itemEntity.kill(((ServerPlayer) player).serverLevel());
 		}
 
 		//Set the shulker box tag equal to the new one
